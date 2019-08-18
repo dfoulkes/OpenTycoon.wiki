@@ -4,8 +4,8 @@
 
 I'm a huge fan of an early 00's game Monopoly Tycoon (MT), although the sun has set on this title a long time ago I am looking to bring it back. This time as an open source community driven initiative.
 
-All will remain the same as the original title with some changes branding being an obvious one, other then that and a much more robust multiplayer options as the WAN options on the MT sucked.
-
+The plan is to keep the integrity of the game, for legal reasons, we will not be using any of the copyrights for obvious reasons, one addition I propose though is a much more robust multiplayer to allow for a much better online multiplayer experience.
+ 
 ## How to Get involved
 I'm one person, I will give this as much time as a I can, however always looking for extra hands wherever that be writing stories for review, code reviews or writing code.
 
